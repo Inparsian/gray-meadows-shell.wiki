@@ -1,4 +1,8 @@
-Keep in mind that overview modules are fairly primitive. They don't have support for asynchronous operations, meaning that any work that your module does would have to be done on the main thread, meaning that any functionality such as making web requests will cause Gray Meadows Shell to hang until the thread goes out of scope, which is undesirable behavior. This may change in the future.
+### A word of warning
+
+Before you write your own custom overview module, you should keep in mind that overview modules are still fairly primitive.
+
+For instance, they don't have support for multi-threading or asynchronous operations. What this means for you is any work that your module does would have to be done on the main thread, meaning that any functionality such as making web requests will cause Gray Meadows Shell to hang until the module is done working, which is undesirable behavior. This may change in the future.
 
 ### Actions
 
