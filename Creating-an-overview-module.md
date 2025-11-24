@@ -41,6 +41,13 @@ impl OverviewSearchModule for OverviewExampleModule {
         vec!["example", "exmple", "e"]
     }
 
+    /// Here you would define the icon the search bar will switch to if this module
+    /// is invoked. This uses the MUI icon standard, you can go here to find an icon:
+    /// https://fonts.google.com/icons
+    fn icon(&self) -> &str {
+        "star"
+    }
+
     /// Here you would define the actual query processing that occurs behind
     /// the scenes, and the search items that are returned.
     fn run(&self, query: &str) -> Vec<OverviewSearchItem> {
